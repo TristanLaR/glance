@@ -38,6 +38,7 @@ jobs:
       - name: Upload macOS artifact
         uses: actions/upload-artifact@v4
         with:
+          compression-level: 0
           name: macos-build
           path: macos/build/Build/Products/Release/glance-macos.tar.gz
 
@@ -71,6 +72,7 @@ jobs:
       - name: Upload Linux artifact
         uses: actions/upload-artifact@v4
         with:
+          compression-level: 0
           name: linux-build
           path: src-tauri/target/release/glance-linux-x86_64.tar.gz
 
